@@ -1,0 +1,7 @@
+$ PY=/workspace/nextwork-portfolio/.venv/bin/python sh demo.sh /tmp/stateful-verify.db | grep -q 'already done' && /workspace/nextwork-portfolio/.venv/bin/python -m pytest -q -p no:cacheprovider tests 2>&1 | tail -1 | grep -q '2 passed' && echo STATEFUL OK
+
+STATEFUL OK
+Exception ignored in: <_io.TextIOWrapper name='<stdout>' mode='w' encoding='utf-8'>
+BrokenPipeError: [Errno 32] Broken pipe
+
+[exit code 0]

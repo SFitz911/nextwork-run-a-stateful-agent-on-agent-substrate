@@ -1,0 +1,11 @@
+CRASH: simulated crash before find_todos
+(process exited with 3)
+resumed -> 3 days, 23 words, 3 open TODOs
+already done -> 3 days, 23 words, 3 open TODOs
+(1, 'fetch_notes', '9071abfc')
+(2, 'count_words', '7410bf99')
+(2, 'resume', 'from step 2')
+(3, 'find_todos', '38110eca')
+(4, 'summarise', '35fdb0b9')
+(5, 'write_report', '420e9b4e')
+runs 2
