@@ -37,7 +37,7 @@ python -m pytest -q tests
 I ran the verification command on 2026-12-03. The full output is in [`docs/verification.txt`](docs/verification.txt).
 
 ```bash
-PY=/workspace/nextwork-portfolio/.venv/bin/python sh demo.sh /tmp/stateful-verify.db | grep -q 'already done' && /workspace/nextwork-portfolio/.venv/bin/python -m pytest -q -p no:cacheprovider tests 2>&1 | tail -1 | grep -q '2 passed' && echo STATEFUL OK
+PY=/workspace/nextwork-portfolio/.venv/bin/python sh demo.sh /tmp/stateful-verify.db > /tmp/stateful-demo.txt && grep 'already done' /tmp/stateful-demo.txt && /workspace/nextwork-portfolio/.venv/bin/python -m pytest -q -p no:cacheprovider tests 2>&1 | tail -1 | grep -q '2 passed' && echo STATEFUL OK
 ```
 
 ## What isn't done, and why
